@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>YouthDestination — Hành trình Đà Lạt của tụi mình</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed-dim": "#a4c9ff",
+            "inverse-on-surface": "#eef0ff",
+            "error-container": "#ffdad6",
+            "background": "#faf8ff",
+            "on-error": "#ffffff",
+            "primary-fixed": "#ffdbce",
+            "on-background": "#131b2e",
+            "surface-container-low": "#f2f3ff",
+            "on-surface-variant": "#5a4138",
+            "on-secondary-container": "#006077",
+            "outline": "#8e7166",
+            "on-secondary": "#ffffff",
+            "on-tertiary-container": "#fdfcff",
+            "secondary-fixed": "#b7eaff",
+            "on-primary-fixed-variant": "#7f2b00",
+            "secondary-container": "#76dcff",
+            "outline-variant": "#e2bfb2",
+            "secondary": "#006780",
+            "on-surface": "#131b2e",
+            "surface-dim": "#d2d9f4",
+            "on-secondary-fixed": "#001f28",
+            "surface-container-highest": "#dae2fd",
+            "surface-bright": "#faf8ff",
+            "inverse-surface": "#283044",
+            "on-primary": "#ffffff",
+            "surface": "#faf8ff",
+            "on-error-container": "#93000a",
+            "on-tertiary": "#ffffff",
+            "surface-tint": "#a73a00",
+            "surface-container-high": "#e2e7ff",
+            "on-primary-fixed": "#370e00",
+            "on-secondary-fixed-variant": "#004e61",
+            "primary": "#a33900",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-container": "#0076d2",
+            "on-tertiary-fixed": "#001c39",
+            "tertiary": "#005da8",
+            "surface-variant": "#dae2fd",
+            "on-tertiary-fixed-variant": "#004883",
+            "inverse-primary": "#ffb599",
+            "primary-container": "#cc4900",
+            "error": "#ba1a1a",
+            "primary-fixed-dim": "#ffb599",
+            "on-primary-container": "#fffbff",
+            "secondary-fixed-dim": "#6cd3f7",
+            "tertiary-fixed": "#d4e3ff",
+            "surface-container": "#eaedff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.25rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": [
+              "Playfair Display"
+            ],
+            "body-sm": [
+              "Inter"
+            ],
+            "title-md": [
+              "Be Vietnam Pro"
+            ],
+            "display-lg": [
+              "Playfair Display"
+            ],
+            "headline-lg": [
+              "Playfair Display"
+            ],
+            "label-md": [
+              "Inter"
+            ],
+            "headline-lg-mobile": [
+              "Playfair Display"
+            ],
+            "label-sm": [
+              "Inter"
+            ],
+            "headline-md": [
+              "Playfair Display"
+            ],
+            "body-lg": [
+              "Be Vietnam Pro"
+            ],
+            "headline-sm": [
+              "Be Vietnam Pro"
+            ],
+            "label-lg": [
+              "Inter"
+            ],
+            "body-md": [
+              "Be Vietnam Pro"
+            ]
+          },
+          "fontSize": {
+            "display-lg-mobile": [
+              "32px",
+              {
+                "lineHeight": "40px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "700"
+              }
+            ],
+            "body-sm": [
+              "13px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "title-md": [
+              "16px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "600"
+              }
+            ],
+            "display-lg": [
+              "48px",
+              {
+                "lineHeight": "56px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "headline-lg": [
+              "36px",
+              {
+                "lineHeight": "44px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg-mobile": [
+              "26px",
+              {
+                "lineHeight": "34px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "14px",
+                "letterSpacing": "0.04em",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-md": [
+              "24px",
+              {
+                "lineHeight": "32px",
+                "fontWeight": "600"
+              }
+            ],
+            "body-lg": [
+              "16px",
+              {
+                "lineHeight": "26px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-sm": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "600"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "500"
+              }
+            ],
+            "body-md": [
+              "14px",
+              {
+                "lineHeight": "22px",
+                "fontWeight": "400"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-6 py-4">
+<!-- Brand -->
+<a class="flex items-center gap-2.5 group" href="#">
+<svg aria-hidden="true" class="w-7 h-7 text-primary transition-transform duration-200 group-hover:scale-105" fill="none" viewbox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 4L7 19H12.5L9 26H23L19.5 19H25L16 4Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M16 26V29" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+<span class="text-headline-md font-headline-md text-primary dark:text-inverse-primary tracking-tight">YouthDestination</span>
+</a>
+<!-- 5 Module Links -->
+<nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-7">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#kham-pha">Khám phá địa điểm</a>
+<a class="font-label-lg text-label-lg border-b-2 border-primary text-primary dark:border-inverse-primary dark:text-inverse-primary font-bold pb-1 transition-colors duration-200" href="#lich-trinh">Lịch trình nhóm</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#chi-tieu">Chi tiêu &amp; Chia tiền</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#nhat-ky">Nhật ký hành trình</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#ky-niem">Kho kỷ niệm</a>
+</nav>
+<!-- Trailing Trip Pill & Actions -->
+<div class="flex items-center gap-3">
+<div class="hidden sm:flex items-center gap-2.5 bg-surface-container-low border border-outline-variant rounded-full pl-3.5 pr-2 py-1.5">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Đà Lạt 3N2Đ</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• Nhóm 5 người</span>
+<div class="flex -space-x-2 ml-1">
+<img class="w-6 h-6 rounded-full object-cover ring-2 ring-surface-container-lowest" data-alt="Portrait of a cheerful young Vietnamese woman smiling outdoors in soft natural morning light, wearing a cozy knit sweater, editorial travel photography style with warm cream and soft peach-mist tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3fo-kBL7OB8BPOu6A50ovGlrBiLUY3_jw5nn8vitFWM7sLWCEh0dTizji4uyZpzVgGe3dbNtxmr5ZWh-SNTNGj6aHUYHTp7PexyroqNptGtLYr1rMLXk2jXnqWZ-sAUbs-0iSQIml1jzBXjR-tu8XDnluqTBTU5POiXkwu1F9462vfNINYoLegIgEEaYAEkVCSlSfpCqB9vcyms1Yn3dtP6Oj5u43-PL3-NpC3aKvd8PBHt4EcruZ6k-hx-e45fE"/>
+<img class="w-6 h-6 rounded-full object-cover ring-2 ring-surface-container-lowest" data-alt="Portrait of a young Vietnamese man wearing casual glasses and a denim jacket, smiling warmly in misty highland daylight, editorial travel photography with clean light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFIUSTjgr5WI9LeGZq4u13yXJ_iqJ9AsrDAjUwtaYNfHz13Us8RUtTgtbJ2FZBV7XMjwKmpnN4UmMKENjo7BuJgIFgzNkBTE4FgsAniWukgO-uj-YtjdoZrfSy455b6MTR35ETU7keEwuJAHkKfCCmtZZkAgdRNB0EIIKFuImCnEbxVXp3CS_cwxeb7f1PZYKLrrNIPpfGchAXL-7xl4xIE1o4UTvvKP5rlYn0oaegHaWsVyLdqTuJsfEujCvRUkk"/>
+<img class="w-6 h-6 rounded-full object-cover ring-2 ring-surface-container-lowest" data-alt="Portrait of a young Vietnamese woman with a camera strap around her neck, soft sunlit pine forest background, warm editorial travel aesthetic with cream and terracotta accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfd4FOsJ6wwobmYagTdgqRiHP0a95qI_iZnB7Z-aL4bIHvkA7FLsA1jDKdSLeH5RlKf-hWH9FQehKI-h2y3y_QNlQqA-7k3J9W0-mPCCQGC6mDyrm2Ocmsy_zznqFhHkm1wokMW3f4Tx0xBoxsPlH4cOg6_A7qxR5Xkxn5EDQHLIBn7MVlqcs057J5bFx94GvjLVKEMqSCdAIqfz4snoRT_Ztx4eiC-N6e1qkKWRMMKVUjlLzqURTx0YQ-xSKednc"/>
+<span class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm flex items-center justify-center ring-2 ring-surface-container-lowest">+2</span>
+</div>
+<button class="ml-1 inline-flex items-center gap-1 bg-primary text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded-full hover:bg-primary-container transition-colors active:scale-95" type="button">
+            + Mời bạn
+          </button>
+</div>
+<button aria-label="Thêm thành viên" class="p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined">group_add</span>
+</button>
+<button aria-label="Thông báo" class="relative p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary"></span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-8 space-y-10">
+<!-- Hero / Trip Overview Header -->
+<section class="relative bg-surface-container-lowest border border-outline-variant rounded-xl p-6 md:p-8 shadow-sm overflow-hidden">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+<div class="space-y-3 max-w-3xl">
+<div class="inline-flex items-center gap-2 bg-secondary-container/25 text-on-secondary-container px-3.5 py-1.5 rounded-full">
+<svg class="w-4 h-4 text-secondary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+</svg>
+<span class="font-label-md text-label-md font-semibold">Thời tiết lý tưởng • 5 cung đường</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface">
+            Hành trình Đà Lạt của tụi mình
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Tháng 11 • 14°C – 22°C • Săn mây, cà phê đồi thông &amp; ăn sập phố núi
+          </p>
+</div>
+<div class="flex flex-wrap items-center gap-3">
+<button class="inline-flex items-center gap-2 bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg px-4 py-2.5 rounded-lg hover:bg-surface-container-low transition-colors" type="button">
+<svg class="w-4 h-4 text-secondary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+<line x1="9" x2="9" y1="3" y2="18"></line>
+<line x1="15" x2="15" y1="6" y2="21"></line>
+</svg>
+            Xem bản đồ tổng thể
+          </button>
+<button class="inline-flex items-center gap-2 bg-primary text-on-primary font-label-lg text-label-lg px-5 py-2.5 rounded-lg hover:bg-primary-container transition-colors shadow-sm" type="button">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<line x1="12" x2="12" y1="5" y2="19"></line>
+<line x1="5" x2="19" y1="12" y2="12"></line>
+</svg>
+            Thêm hoạt động mới
+          </button>
+</div>
+</div>
+</section>
+<!-- Module 1: Khám phá địa điểm (Explore Dalat Places) -->
+<section class="space-y-5" id="kham-pha">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">01 / Khám phá địa điểm</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Gợi ý điểm đến theo cung đường</h2>
+</div>
+<a class="font-label-lg text-label-lg text-primary hover:underline inline-flex items-center gap-1" href="#">
+          Xem tất cả 48 địa điểm
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+</a>
+</div>
+<!-- Route Filter Pills -->
+<div class="flex flex-wrap gap-2.5" id="route-filters">
+<button class="route-pill bg-primary text-on-primary font-label-md text-label-md px-4 py-2 rounded-full transition-all" type="button">Trung tâm – Hồ Xuân Hương</button>
+<button class="route-pill bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md px-4 py-2 rounded-full transition-all" type="button">Đồi Chè Cầu Đất – Trại Mát</button>
+<button class="route-pill bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md px-4 py-2 rounded-full transition-all" type="button">Hồ Tuyền Lâm – Đèo Prenn</button>
+<button class="route-pill bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md px-4 py-2 rounded-full transition-all" type="button">Tà Nung – Thác Voi</button>
+<button class="route-pill bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md px-4 py-2 rounded-full transition-all" type="button">Làng Cù Lần – Langbiang</button>
+</div>
+<!-- 3 Place Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div>
+<div class="relative h-52 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A sunlit wooden cafe in Dalat surrounded by lush green pine trees and blooming white daisies, warm morning mist in the background, editorial travel photography with bright cream and warm orange sunset tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMFcteMw1GVKLllNKFyUwjaa8pL0VsdyXZHHOhz7N5ym0qeoAaad9mBQbDeSvbdjp4dVtbYfuZJMHXS6yi0S4YsrIeWFGlC7otskVVnclRtrEiiaUnSbch1jwqEtCfvLQjxtHGZ0I1h4HpoNHTDBbLBp_cYLuY6c1MQ1vf3vCvG84tp2OYeb0Bt6y3WDth_8BYYnEvCp0PKqPmqW7-cEPZnxkFHqohRNDZ03cqC07KBYLXu0Sgl8ViYoSCLXuCZWo"/>
+<span class="absolute top-3 left-3 bg-surface-container-lowest/95 text-on-surface font-label-sm text-label-sm px-3 py-1 rounded-full border border-outline-variant">Cà phê</span>
+</div>
+<div class="p-5 space-y-2">
+<p class="font-label-sm text-label-sm text-secondary">Đồi Chè Cầu Đất – Trại Mát</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Tiệm Cà Phê Túi Mơ To</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Không gian nhà kính ngập nắng, view thung lũng đèn lồng và vườn cúc họa mi đặc trưng phố núi.</p>
+</div>
+</div>
+<div class="px-5 pb-5 pt-2 flex items-center justify-between border-t border-outline-variant/50">
+<span class="font-label-md text-label-md text-on-surface-variant">07:00 – 21:30</span>
+<button class="add-itinerary-btn inline-flex items-center gap-1.5 text-primary font-label-lg text-label-lg hover:bg-primary-fixed/40 px-3 py-1.5 rounded-lg transition-colors" type="button">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><line x1="12" x2="12" y1="5" y2="19"></line><line x1="5" x2="19" y1="12" y2="12"></line></svg>
+              Thêm vào lịch trình
+            </button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div>
+<div class="relative h-52 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Steaming Vietnamese chicken hotpot with fresh basil leaves and bamboo shoots on a wooden table in a cozy Dalat restaurant, soft warm indoor lighting, appetizing editorial food photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwGW4yJGNR3N0wVECBlzDBcBAKCNHOe3PpjXOVSURD16S85uUpwsp-c3gND4cAjnsysJLONmeotuA2fSDau6RNOv1YhCd-E7HFay8BvRs4RII3HEBjzDJTFQaKlZdvjlPoIJNfFipjdk55CsnAg7qalW-e6STMxYgvRQiEnIKUcFHeMbnu8H2Ylqy3KcoomQsbkmYyeqN9d6hGJCyYw1R30yL3T50VMVCsWDGy3cHfhtqPhTrJO1Oj16CMEwSLBmI"/>
+<span class="absolute top-3 left-3 bg-surface-container-lowest/95 text-on-surface font-label-sm text-label-sm px-3 py-1 rounded-full border border-outline-variant">Ẩm thực</span>
+</div>
+<div class="p-5 space-y-2">
+<p class="font-label-sm text-label-sm text-secondary">Trung tâm – Hồ Xuân Hương</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Lẩu Gà Lá É Tao Ngộ</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Nồi lẩu nóng hổi thơm mùi lá é, măng tươi và ớt xiêm xanh cực hợp tiết trời se lạnh buổi tối.</p>
+</div>
+</div>
+<div class="px-5 pb-5 pt-2 flex items-center justify-between border-t border-outline-variant/50">
+<span class="font-label-md text-label-md text-on-surface-variant">09:00 – 22:00</span>
+<button class="add-itinerary-btn inline-flex items-center gap-1.5 text-primary font-label-lg text-label-lg hover:bg-primary-fixed/40 px-3 py-1.5 rounded-lg transition-colors" type="button">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><line x1="12" x2="12" y1="5" y2="19"></line><line x1="5" x2="19" y1="12" y2="12"></line></svg>
+              Thêm vào lịch trình
+            </button>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div>
+<div class="relative h-52 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Panoramic view of Da Phu hill in Dalat at 5:30 AM sunrise, sea of fluffy white clouds drifting between dark green pine hills under a soft pastel orange and teal sky, calm editorial landscape photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrX-CyqamOwbtfyIkWM3PnGgbjj3g-HyK_B3vDVygqzuer6TQkWeRj0mh-_Ma-BoxdKxPiKm1IfyOjw0R8dymd0NuVyCuo8JtmF41zHO_n_Ps810vEZCU_Hsxg-hr2hz7qeWD6VLhg-IFqO9EP0lXlrxzn3IOB89kpSwMSUvjAaSjb0CClG2-1kePZYqhGrnad_euZV7xAcpVQxWqr5LC2l0CIdu7FuYTeL43JxTzf2O1PPaFSgw--UclPZb-DcaI"/>
+<span class="absolute top-3 left-3 bg-surface-container-lowest/95 text-on-surface font-label-sm text-label-sm px-3 py-1 rounded-full border border-outline-variant">Săn mây</span>
+</div>
+<div class="p-5 space-y-2">
+<p class="font-label-sm text-label-sm text-secondary">Săn mây sáng sớm</p>
+<h3 class="font-headline-md text-headline-md text-on-surface">Đồi Đa Phú</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Điểm đón bình minh và biển mây lý tưởng cách trung tâm 20 phút, đường dễ đi cho nhóm bạn.</p>
+</div>
+</div>
+<div class="px-5 pb-5 pt-2 flex items-center justify-between border-t border-outline-variant/50">
+<span class="font-label-md text-label-md text-on-surface-variant">05:00 – 07:30</span>
+<button class="add-itinerary-btn inline-flex items-center gap-1.5 text-primary font-label-lg text-label-lg hover:bg-primary-fixed/40 px-3 py-1.5 rounded-lg transition-colors" type="button">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><line x1="12" x2="12" y1="5" y2="19"></line><line x1="5" x2="19" y1="12" y2="12"></line></svg>
+              Thêm vào lịch trình
+            </button>
+</div>
+</article>
+</div>
+</section>
+<!-- Bento Grid: Module 2 (Lịch trình nhóm) + Module 3 (Chi tiêu & Chia tiền) -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- Module 2: Lịch trình nhóm (8 cols) -->
+<div class="lg:col-span-8 bg-surface-container-lowest border border-outline-variant rounded-xl p-6 space-y-6 shadow-sm" id="lich-trinh">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">02 / Lịch trình nhóm</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Kế hoạch 3N2Đ cùng nhau</h2>
+</div>
+<div class="inline-flex items-center gap-2 bg-secondary-container/25 text-on-secondary-container px-3 py-1.5 rounded-full">
+<svg class="w-4 h-4 text-secondary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 2v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="M20 12h2"></path><path d="m19.07 4.93-1.41 1.41"></path><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128"></path><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"></path></svg>
+<span class="font-label-md text-label-md font-semibold">14°C – 22°C</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<!-- Day 1 -->
+<div class="bg-background border border-outline-variant rounded-xl p-4 space-y-3">
+<div class="flex items-center justify-between pb-2 border-b border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ngày 1: Phố núi &amp; Hồ Xuân Hương</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Thứ 6</span>
+</div>
+<div class="space-y-2.5">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-3 flex items-start gap-3">
+<svg class="w-4 h-4 text-on-surface-variant mt-1 shrink-0 cursor-grab" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="9" cy="5" r="1"></circle><circle cx="9" cy="12" r="1"></circle><circle cx="9" cy="19" r="1"></circle><circle cx="15" cy="5" r="1"></circle><circle cx="15" cy="12" r="1"></circle><circle cx="15" cy="19" r="1"></circle></svg>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-primary">08:30</span>
+<span class="font-label-sm text-label-sm bg-secondary-container/25 text-on-secondary-container px-2 py-0.5 rounded-full">Trung tâm</span>
+</div>
+<p class="font-title-md text-title-md text-on-surface">Check-in Homestay &amp; Bánh mì xíu mại</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-3 flex items-start gap-3">
+<svg class="w-4 h-4 text-on-surface-variant mt-1 shrink-0 cursor-grab" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="9" cy="5" r="1"></circle><circle cx="9" cy="12" r="1"></circle><circle cx="9" cy="19" r="1"></circle><circle cx="15" cy="5" r="1"></circle><circle cx="15" cy="12" r="1"></circle><circle cx="15" cy="19" r="1"></circle></svg>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-primary">19:00</span>
+<span class="font-label-sm text-label-sm bg-secondary-container/25 text-on-secondary-container px-2 py-0.5 rounded-full">Hồ Xuân Hương</span>
+</div>
+<p class="font-title-md text-title-md text-on-surface">Lẩu Gà Lá É Tao Ngộ &amp; Dạo chợ đêm</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Day 2 -->
+<div class="bg-background border border-outline-variant rounded-xl p-4 space-y-3">
+<div class="flex items-center justify-between pb-2 border-b border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ngày 2: Săn mây Cầu Đất &amp; Đồi thông</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Thứ 7</span>
+</div>
+<div class="space-y-2.5">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-3 flex items-start gap-3">
+<svg class="w-4 h-4 text-on-surface-variant mt-1 shrink-0 cursor-grab" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="9" cy="5" r="1"></circle><circle cx="9" cy="12" r="1"></circle><circle cx="9" cy="19" r="1"></circle><circle cx="15" cy="5" r="1"></circle><circle cx="15" cy="12" r="1"></circle><circle cx="15" cy="19" r="1"></circle></svg>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-primary">05:30</span>
+<span class="font-label-sm text-label-sm bg-secondary-container/25 text-on-secondary-container px-2 py-0.5 rounded-full">Cầu Đất</span>
+</div>
+<p class="font-title-md text-title-md text-on-surface">Đồi Đa Phú săn mây sáng sớm</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-3 flex items-start gap-3">
+<svg class="w-4 h-4 text-on-surface-variant mt-1 shrink-0 cursor-grab" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="9" cy="5" r="1"></circle><circle cx="9" cy="12" r="1"></circle><circle cx="9" cy="19" r="1"></circle><circle cx="15" cy="5" r="1"></circle><circle cx="15" cy="12" r="1"></circle><circle cx="15" cy="19" r="1"></circle></svg>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-primary">14:00</span>
+<span class="font-label-sm text-label-sm bg-secondary-container/25 text-on-secondary-container px-2 py-0.5 rounded-full">Trại Mát</span>
+</div>
+<p class="font-title-md text-title-md text-on-surface">Tiệm Cà Phê Túi Mơ To</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Compact Highland-Teal Route Map Preview -->
+<div class="relative rounded-xl overflow-hidden border border-outline-variant h-44">
+<img class="w-full h-full object-cover" data-alt="Clean minimalist vector-style travel map of Dalat Vietnam showing connected highland teal route lines and warm orange waypoint pins between Xuan Huong Lake, Da Phu Hill, and Cau Dat Tea Hill on a soft cream background." data-location="Đà Lạt, Việt Nam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGMQ7s7GWVe3GGES4k8Xg4zGJ5ipqTExvNiyfeIWQauFVPOTBDs4XohMaqSEalMEarGlvagczUhG2xoseYcgNdG_GEl-m5KMW834sqJtpYlE0e6n7_x-DF82emTp1d86CF8oO16Mc3JEpRYhCdNdHfqR4FqM2OvJaIXc-GnfK6afnpwknHurGkNWpmaVt4FZhbe_OLUIXCUKxFYWt2i8Oo52dt4LZi37-9loVI0jlUscVKbQ_qj2leaI5DVBmXGQg"/>
+<div class="absolute bottom-3 left-3 right-3 bg-surface-container-lowest/95 border border-outline-variant rounded-lg px-4 py-2.5 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Tuyến đường Ngày 2 • 24 km • ~45 phút di chuyển</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">3 điểm dừng</span>
+</div>
+</div>
+</div>
+<!-- Module 3: Kế hoạch chi tiêu & Chia tiền (4 cols) -->
+<div class="lg:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-xl p-6 space-y-6 shadow-sm" id="chi-tieu">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">03 / Chi tiêu &amp; Chia tiền</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-1">Quỹ nhóm 5 người</h2>
+</div>
+<!-- Budget Progress -->
+<div class="bg-background border border-outline-variant rounded-xl p-4 space-y-3">
+<div class="flex items-baseline justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Tổng ngân sách</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">64.5%</span>
+</div>
+<p class="font-title-md text-title-md text-on-surface">Đã chi 6.450.000đ / 10.000.000đ</p>
+<div class="w-full h-2.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 64.5%;"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Trung bình 1.290.000đ / người</p>
+</div>
+<!-- Minimized Settlement Suggestion -->
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md text-on-surface">Gợi ý tất toán tối ưu</h3>
+<span class="font-label-sm text-label-sm bg-secondary-container/25 text-on-secondary-container px-2.5 py-0.5 rounded-full">2 giao dịch</span>
+</div>
+<div class="divide-y divide-outline-variant border border-outline-variant rounded-xl bg-surface-container-lowest">
+<div class="p-3.5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-body-md text-body-md font-medium text-on-surface">Minh Anh</span>
+<svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+<span class="font-body-md text-body-md font-medium text-on-surface">Tuấn Kiệt</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary font-semibold">320.000đ</span>
+</div>
+<div class="p-3.5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-body-md text-body-md font-medium text-on-surface">Hà My</span>
+<svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+<span class="font-body-md text-body-md font-medium text-on-surface">Linh Chi</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary font-semibold">185.000đ</span>
+</div>
+</div>
+</div>
+<button class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg py-2.5 rounded-lg hover:border-primary hover:text-primary transition-colors" type="button">
+          + Ghi nhận khoản chi mới
+        </button>
+</div>
+</section>
+<!-- Bento Grid: Module 4 (Nhật ký hành trình) + Module 5 (Kho kỷ niệm) -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+<!-- Module 4: Nhật ký hành trình (5 cols) -->
+<div class="lg:col-span-5 bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between space-y-5 shadow-sm" id="nhat-ky">
+<div class="space-y-4">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">04 / Nhật ký hành trình</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-1">Buổi sáng 5h30 trên Đồi Đa Phú</h2>
+</div>
+<div class="flex items-center gap-3">
+<img class="w-9 h-9 rounded-full object-cover border border-outline-variant" data-alt="Portrait of a young Vietnamese woman smiling softly in morning highland mist, wearing a warm beige scarf, editorial travel portrait photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-E447Q7Of8E1X6ifnWuYJZKbVgzqzpVaCaOQ8rq2OGVuznwG3CvF_zj7Ifla_7D3COmwryBTt5iI6Ld3yVjZEnj3_A7L74mE5Npkq_o-tkRd_mZk9Ziu0gArQG-PIv5jYrWGnf8t3Tb16360asZb4H7ML9QJymp1HSAWX2GFcBE-2Z3iwnGj0RAY77QJSJCV7G3cQhMDQ9WHyVvMadJqMawP6Qf6TxZ2HA0VsyCyTxxl9cwvqpNxIZcojKnIE0v8"/>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Linh Chi</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Đăng 2 giờ trước • Ngày 2</p>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Cả nhóm dậy từ 4h30 chạy xe máy xuyên màn sương lạnh 14°C. Lúc mặt trời vừa ló rạng sau rặng thông, biển mây trắng xóa trôi ngay dưới chân khiến ai cũng lặng người. Ly cà phê nóng mang theo ấm hẳn cả buổi sáng.
+          </p>
+</div>
+<!-- Embedded Place Card -->
+<div class="bg-background border border-outline-variant rounded-xl p-3.5 flex items-center gap-3.5">
+<img class="w-14 h-14 rounded-lg object-cover shrink-0" data-alt="Small square thumbnail of Da Phu Hill in Dalat with golden sunrise light over pine trees and white mist, editorial travel photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiYATBFJX5NT1yusT0g9M9hXHqbGhmhLQFpHtrgmwDcIomM6iNF1v0PdxvbxlA6LuHqCGr0b0fpSxPntai6nwjhQeaUrtnLPxF0xInn4WjOITE3N42YQLUf_le3zAon-55c-pb5jJj_FF2zX02P9RIQ6u7xeBTlXaj5AHLuTAr0SsrzdtAmpYYZMb955gVt9RQzpc2_F_wDHKvjAmYUEOOFSgLKbND-Yy7zvisQFei3GxB9Xpioiy8s4oJZSXm4GM"/>
+<div class="min-w-0 flex-1">
+<p class="font-label-sm text-label-sm text-secondary">Địa điểm đã gắn</p>
+<p class="font-title-md text-title-md text-on-surface truncate">Đồi Đa Phú • Săn mây</p>
+</div>
+<svg class="w-5 h-5 text-on-surface-variant shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg>
+</div>
+</div>
+<!-- Module 5: Kho kỷ niệm (7 cols) -->
+<div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col justify-between space-y-5 shadow-sm" id="ky-niem">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">05 / Kho kỷ niệm</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-1">Album ảnh &amp; Dấu chân Đà Lạt</h2>
+</div>
+<div class="inline-flex items-center gap-2 bg-secondary-container/25 text-on-secondary-container px-3.5 py-1.5 rounded-full">
+<svg class="w-4 h-4 text-secondary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+<span class="font-label-md text-label-md font-semibold">Bản đồ dấu chân Đà Lạt • 12 địa điểm đã check-in</span>
+</div>
+</div>
+<!-- Curated Photo/Video Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+<div class="relative rounded-xl overflow-hidden aspect-square">
+<img class="w-full h-full object-cover" data-alt="Group of five young Vietnamese friends laughing together in a pine forest in Dalat, warm golden hour sunlight, candid editorial travel photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAehXa2k91cX85lHDpQW4PvDyUwQwungArR9F4ZQF0Je1YQQf0RphwZH338UeU2VjpWlXL200i_46zYbGSAp4Kv1yDvVjK4jaEVl1_FtKN-HBA44L-dMen-UHzp_jXO-aLj_rUx_dFt7MUmkMc0ULP-4jASWJM_PouY9kBIhfv9mrsOrsxHnA8oulGypEPDQigs9W_VUS6Hm1qih0FiVuMQkBQXss2Uecx_54O-ngAqOIG0BePxNGqInWK4BlOoGU"/>
+</div>
+<div class="relative rounded-xl overflow-hidden aspect-square">
+<img class="w-full h-full object-cover" data-alt="Close-up of two steaming cups of Vietnamese egg coffee on a wooden balcony overlooking misty Dalat hills, soft morning light, editorial cafe photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC__ujY2I5txQZOe_hCgCd63H-sTXVhzp70IOlzFIKlKx-KNbaLrHCSknMI-Cokil51S30rRzVdP2WT4xxiM-u_CvqpVfNLqiNJaVJXTSKYUydtgWLoDWO9JULXAE_vhkhBAzjNkNS0ewwh-G_ySDnaESKC5F9zZJTOSeRWSNJS-Mx3fYt9Q_R65bFLeX-wu0-H8x5Bvt9HqkHEWmZK7X0mxtTA0QLC4uRx7UZX012jWEY7aSyI0N4WwmIVTld_ZGQ"/>
+</div>
+<div class="relative rounded-xl overflow-hidden aspect-square">
+<img class="w-full h-full object-cover" data-alt="Peaceful sunset reflection on Xuan Huong Lake in Dalat with pastel orange and soft teal sky, calm editorial landscape photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXADXG0lmf_-RvakTKSd9u0g6Elg6SJfoGK09SVKOKqqwdtGpZgoa7IRQCzS10RmkbFGK-X6OosKszfW6ttE_LdmU6oSvgSqosOOrH3uWGvPAi7WF_mNXFrlUnRZDK3E-KWs961RzoIhNQHbI9izfmrAx_RFm2lNbgAYzQNLbTsVkvc1XFBwXBlZhc-UCWj-cd6ejWPdBORsxUcZCgzNxtlzOKP-TxMlOCkX0UZo-vEAZ4NBeM8SRGK8_5eoceQvI"/>
+</div>
+<div class="relative rounded-xl overflow-hidden aspect-square">
+<img class="w-full h-full object-cover" data-alt="Vibrant Dalat night market street food stall with grilled rice paper pizza and warm glowing lanterns, lively editorial travel photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2Vpv_SjJnKfEeGV0yf2q1_WSQrKlZ2kD9tLvM9A0t1e8Qimi1Tq8xlqw9S__gCZBepfTopXegEWJoiyG2B2JYCgR1wLCY9NWasZK3WT18J3_u4rNAWCjcMi2hTPinYiurxcxIt6gyWFYYx7Xykm_xXSvII43nEXBiJ5hKiLnjCKjYRWUZgMaUVwSEkpx5daTkAcfPWau2Mrr7Y5pihZ8SxmONXnn8sVxSkPWOmeVz0w9kfnwdGqOmsNt2uJJH9YA"/>
+<div class="absolute inset-0 bg-on-surface/40 flex items-center justify-center">
+<span class="font-title-md text-title-md text-on-primary">+36 ảnh</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<script>
+    // Interactive route filter pills
+    document.querySelectorAll('.route-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.route-pill').forEach((p) => {
+          p.classList.remove('bg-primary', 'text-on-primary');
+          p.classList.add('bg-surface-container-lowest', 'border', 'border-outline-variant', 'text-on-surface-variant');
+        });
+        pill.classList.remove('bg-surface-container-lowest', 'border', 'border-outline-variant', 'text-on-surface-variant');
+        pill.classList.add('bg-primary', 'text-on-primary');
+      });
+    });
+
+    // Interactive "Thêm vào lịch trình" button feedback
+    document.querySelectorAll('.add-itinerary-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        btn.innerHTML = '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Đã thêm';
+        btn.classList.add('bg-secondary-container/25', 'text-on-secondary-container');
+        btn.classList.remove('text-primary');
+      });
+    });
+  </script>
+</body></html>

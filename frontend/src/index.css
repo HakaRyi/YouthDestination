@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #FFF7ED;
+  --color-card: #FFFFFF;
+  --color-border-soft: #FCEAE1;
+  --color-border-strong: #F2D3C2;
+  --color-ink: #0F172A;
+  --color-ink-muted: #475569;
+  --color-primary: #EA580C;
+  --color-primary-strong: #C2410C;
+  --color-primary-dark: #9A3412;
+  --color-primary-soft: #FFEDD5;
+  --color-teal: #0891B2;
+  --color-teal-dark: #0E7490;
+  --color-teal-soft: #ECFEFF;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-label: "Inter", "Be Vietnam Pro", system-ui, sans-serif;
+
+  --shadow-warm: 0 8px 24px -4px rgba(15, 23, 42, 0.06);
+  --shadow-warm-lg: 0 14px 36px -8px rgba(15, 23, 42, 0.09);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
