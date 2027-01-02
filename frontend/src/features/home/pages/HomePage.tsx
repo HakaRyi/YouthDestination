@@ -5,11 +5,15 @@ import { ItineraryPreviewSection } from '../components/ItineraryPreviewSection'
 import { JournalPreviewSection } from '../components/JournalPreviewSection'
 import { MemoriesPreviewSection } from '../components/MemoriesPreviewSection'
 
-export function HomePage() {
+interface HomePageProps {
+  onNavigate?: (path: string) => void
+}
+
+export function HomePage({ onNavigate }: HomePageProps) {
   return (
     <>
       <HeroSection />
-      <ExplorePlacesSection />
+      <ExplorePlacesSection onExploreAll={() => onNavigate?.('/places')} />
 
       <section className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
         <ItineraryPreviewSection />

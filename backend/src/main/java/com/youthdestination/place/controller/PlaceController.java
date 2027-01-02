@@ -3,17 +3,25 @@ package com.youthdestination.place.controller;
 import java.util.List;
 
 import com.youthdestination.common.response.ApiResponse;
+import com.youthdestination.place.dto.CreatePlaceRequest;
+import com.youthdestination.place.dto.CreatePlaceReviewRequest;
+import com.youthdestination.place.dto.PlaceReviewResponse;
 import com.youthdestination.place.dto.PlaceSummaryResponse;
 import com.youthdestination.place.dto.RouteAreaResponse;
 import com.youthdestination.place.model.DalatRouteArea;
 import com.youthdestination.place.model.PlaceCategory;
 import com.youthdestination.place.service.PlaceService;
+import jakarta.validation.Valid;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
+import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
@@ -53,6 +61,26 @@ public class PlaceController {
     @GetMapping("/{slug}")
     public ApiResponse<PlaceSummaryResponse> getPlaceBySlug(@PathVariable String slug) {
         return ApiResponse.ok(placeService.getBySlug(slug));
+    }
+
+    @PostMapping
+    @ResponseStatus(HttpStatus.CREATED)
+    public ApiResponse<PlaceSummaryResponse> createPlace(@Valid @RequestBody CreatePlaceRequest request) {
+        return ApiResponse.ok("Đã thêm địa điểm mới", placeService.createPlace(request));
+    }
+
+    @GetMapping("/{slug}/reviews")
+    public ApiResponse<List<PlaceReviewResponse>> listReviews(@PathVariable String slug) {
+        return ApiResponse.ok(placeService.listReviews(slug));
+    }
+
+    @PostMapping("/{slug}/reviews")
+    @ResponseStatus(HttpStatus.CREATED)
+    public ApiResponse<PlaceReviewResponse> addReview(
+        @PathVariable String slug,
+        @Valid @RequestBody CreatePlaceReviewRequest request
+    ) {
+        return ApiResponse.ok("Đã gửi đánh giá", placeService.addReview(slug, request));
     }
 
     @GetMapping("/routes")

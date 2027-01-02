@@ -1,26 +1,29 @@
-import { useState } from 'react'
 import { Bell, Plus, Trees, UserPlus } from 'lucide-react'
 
 const NAV_ITEMS = [
-  { id: 'kham-pha', label: 'Khám phá địa điểm' },
-  { id: 'lich-trinh', label: 'Lịch trình nhóm' },
-  { id: 'chi-tieu', label: 'Chi tiêu & Chia tiền' },
-  { id: 'nhat-ky', label: 'Nhật ký hành trình' },
-  { id: 'ky-niem', label: 'Kho kỷ niệm' },
+  { id: 'kham-pha', label: 'Khám phá địa điểm', path: '/places' },
+  { id: 'lich-trinh', label: 'Lịch trình nhóm', path: '/#lich-trinh' },
+  { id: 'chi-tieu', label: 'Chi tiêu & Chia tiền', path: '/#chi-tieu' },
+  { id: 'nhat-ky', label: 'Nhật ký hành trình', path: '/#nhat-ky' },
+  { id: 'ky-niem', label: 'Kho kỷ niệm', path: '/#ky-niem' },
 ] as const
 
 interface NavbarProps {
   memberAvatars: { name: string; src: string }[]
+  currentPath: string
+  onNavigate: (path: string) => void
 }
 
-export function Navbar({ memberAvatars }: NavbarProps) {
-  const [activeNav, setActiveNav] = useState<string>('lich-trinh')
-
+export function Navbar({ memberAvatars, currentPath, onNavigate }: NavbarProps) {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border-soft bg-card/95 shadow-[0_2px_12px_-4px_rgba(15,23,42,0.05)] backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3.5 lg:px-6">
         <a
-          href="#"
+          href="/"
+          onClick={(e) => {
+            e.preventDefault()
+            onNavigate('/')
+          }}
           className="flex shrink-0 items-center gap-2 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
           <Trees className="h-6 w-6 text-primary-strong" aria-hidden="true" />
@@ -31,12 +34,17 @@ export function Navbar({ memberAvatars }: NavbarProps) {
 
         <nav aria-label="Điều hướng chính" className="hidden items-center gap-5 xl:flex">
           {NAV_ITEMS.map((item) => {
-            const isActive = activeNav === item.id
+            const isActive =
+              (item.path === '/places' && currentPath === '/places') ||
+              (item.id === 'lich-trinh' && currentPath === '/')
             return (
               <a
                 key={item.id}
-                href={`#${item.id}`}
-                onClick={() => setActiveNav(item.id)}
+                href={item.path}
+                onClick={(e) => {
+                  e.preventDefault()
+                  onNavigate(item.path)
+                }}
                 className={`whitespace-nowrap border-b-2 pb-1 text-sm font-medium transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary ${
                   isActive
                     ? 'border-primary-strong font-semibold text-primary-strong'
@@ -55,9 +63,7 @@ export function Navbar({ memberAvatars }: NavbarProps) {
             <span className="whitespace-nowrap font-label text-xs font-semibold text-ink">
               Đà Lạt 3N2Đ
             </span>
-            <span className="whitespace-nowrap font-label text-xs text-ink-muted">
-              • 5 người
-            </span>
+            <span className="whitespace-nowrap font-label text-xs text-ink-muted">• 5 người</span>
             <div className="flex -space-x-2 pl-0.5">
               {memberAvatars.map((member) => (
                 <img

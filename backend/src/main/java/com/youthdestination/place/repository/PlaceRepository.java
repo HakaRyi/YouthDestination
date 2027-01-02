@@ -15,6 +15,8 @@ public interface PlaceRepository extends JpaRepository<Place, UUID> {
 
     Optional<Place> findBySlugAndStatus(String slug, String status);
 
+    boolean existsBySlug(String slug);
+
     @Query(
         value = """
             SELECT p.*

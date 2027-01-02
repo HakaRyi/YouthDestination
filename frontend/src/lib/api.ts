@@ -5,21 +5,32 @@ export interface ApiResponse<T> {
   timestamp: string
 }
 
-export async function apiGet<T>(path: string, signal?: AbortSignal): Promise<T> {
+async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const response = await fetch(path, {
-    method: 'GET',
-    headers: { Accept: 'application/json' },
-    signal,
+    ...init,
+    headers: {
+      Accept: 'application/json',
+      ...(init?.body ? { 'Content-Type': 'application/json' } : {}),
+      ...init?.headers,
+    },
   })
 
-  if (!response.ok) {
-    throw new Error(`Request failed with status ${response.status}`)
-  }
+  const payload = (await response.json().catch(() => null)) as ApiResponse<T> | null
 
-  const payload = (await response.json()) as ApiResponse<T>
-  if (!payload.success) {
-    throw new Error(payload.message || 'API returned an error')
+  if (!response.ok || !payload?.success) {
+    throw new Error(payload?.message || `Request failed with status ${response.status}`)
   }
 
   return payload.data
+}
+
+export function apiGet<T>(path: string, signal?: AbortSignal): Promise<T> {
+  return request<T>(path, { method: 'GET', signal })
+}
+
+export function apiPost<TReq, TRes>(path: string, body: TReq): Promise<TRes> {
+  return request<TRes>(path, {
+    method: 'POST',
+    body: JSON.stringify(body),
+  })
 }

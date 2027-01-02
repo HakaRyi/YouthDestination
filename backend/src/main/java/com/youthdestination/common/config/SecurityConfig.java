@@ -14,10 +14,12 @@ public class SecurityConfig {
     @Bean
     SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         return http
-            .csrf(csrf -> csrf.ignoringRequestMatchers("/api/v1/health"))
+            // shortcut: ignore CSRF & permit POST places/reviews until Batch 2-3 auth lands, then enforce csrf.spa() + authenticated
+            .csrf(csrf -> csrf.ignoringRequestMatchers("/api/v1/health", "/api/v1/places/**"))
             .authorizeHttpRequests(auth -> auth
                 .requestMatchers("/api/v1/health", "/actuator/health", "/actuator/info").permitAll()
                 .requestMatchers(HttpMethod.GET, "/api/v1/places/**").permitAll()
+                .requestMatchers(HttpMethod.POST, "/api/v1/places", "/api/v1/places/*/reviews").permitAll()
                 .anyRequest().authenticated()
             )
             .build();

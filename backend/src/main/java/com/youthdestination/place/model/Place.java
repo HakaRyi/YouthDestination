@@ -79,6 +79,46 @@ public class Place {
     protected Place() {
     }
 
+    public static Place create(
+        String slug,
+        String name,
+        PlaceCategory category,
+        DalatRouteArea wardArea,
+        String address,
+        String description,
+        double longitude,
+        double latitude,
+        Long priceMin,
+        Long priceMax,
+        String openingHours,
+        String[] tags,
+        String imageUrl,
+        String status
+    ) {
+        Place place = new Place();
+        place.id = UUID.randomUUID();
+        place.slug = slug;
+        place.name = name;
+        place.category = category;
+        place.wardArea = wardArea;
+        place.address = address;
+        place.description = description;
+        place.location = createPoint(longitude, latitude);
+        place.priceMin = priceMin;
+        place.priceMax = priceMax;
+        place.openingHours = openingHours;
+        place.tags = tags != null ? tags : new String[0];
+        place.imageUrl = imageUrl;
+        place.avgRating = BigDecimal.ZERO.setScale(1);
+        place.status = status;
+        place.createdAt = Instant.now();
+        return place;
+    }
+
+    public void updateAvgRating(BigDecimal avgRating) {
+        this.avgRating = avgRating;
+    }
+
     /**
      * Đóng gói việc tạo Point tại duy nhất một nơi để tránh nhầm thứ tự (lat, lng).
      * Trong JTS và PostGIS: x = kinh độ (lng), y = vĩ độ (lat).

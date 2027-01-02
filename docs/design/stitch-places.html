@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Khám phá địa điểm Đà Lạt — YouthDestination</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-fixed-dim": "#6cd3f7",
+            "on-primary-fixed-variant": "#7f2b00",
+            "tertiary-fixed": "#d4e3ff",
+            "on-tertiary-container": "#fdfcff",
+            "primary-fixed": "#ffdbce",
+            "inverse-primary": "#ffb599",
+            "on-primary-fixed": "#370e00",
+            "background": "#faf8ff",
+            "on-tertiary-fixed": "#001c39",
+            "inverse-surface": "#283044",
+            "tertiary-fixed-dim": "#a4c9ff",
+            "on-surface-variant": "#5a4138",
+            "primary-fixed-dim": "#ffb599",
+            "on-surface": "#131b2e",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed-variant": "#004e61",
+            "surface-bright": "#faf8ff",
+            "on-secondary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "on-error": "#ffffff",
+            "on-secondary-container": "#006077",
+            "secondary": "#006780",
+            "outline": "#8e7166",
+            "outline-variant": "#e2bfb2",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed": "#001f28",
+            "surface-container-highest": "#dae2fd",
+            "secondary-fixed": "#b7eaff",
+            "tertiary": "#005da8",
+            "surface": "#faf8ff",
+            "surface-container-low": "#f2f3ff",
+            "inverse-on-surface": "#eef0ff",
+            "on-primary-container": "#fffbff",
+            "tertiary-container": "#0076d2",
+            "surface-container-high": "#e2e7ff",
+            "secondary-container": "#76dcff",
+            "surface-tint": "#a73a00",
+            "on-tertiary-fixed-variant": "#004883",
+            "surface-container": "#eaedff",
+            "surface-dim": "#d2d9f4",
+            "surface-variant": "#dae2fd",
+            "on-tertiary": "#ffffff",
+            "on-background": "#131b2e",
+            "primary": "#a33900",
+            "error": "#ba1a1a",
+            "primary-container": "#cc4900"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.25rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "margin": "1.5rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Playfair Display"],
+            "body-lg": ["Be Vietnam Pro"],
+            "label-sm": ["Inter"],
+            "headline-sm": ["Be Vietnam Pro"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "label-md": ["Inter"],
+            "body-sm": ["Inter"],
+            "display-lg": ["Playfair Display"],
+            "title-md": ["Be Vietnam Pro"],
+            "body-md": ["Be Vietnam Pro"],
+            "headline-lg": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "label-lg": ["Inter"]
+          },
+          "fontSize": {
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #e2bfb2;
+      border-radius: 9999px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #a33900;
+    }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-6 py-4">
+<!-- Brand Logo -->
+<a class="flex items-center gap-2.5 group" href="#">
+<span class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-on-primary shadow-sm">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M3 17l6-6 4 4 8-8M17 7h4v4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</span>
+<span class="text-headline-md font-headline-md font-bold tracking-tight text-primary dark:text-inverse-primary">YouthDestination</span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav class="hidden md:flex items-center gap-7">
+<a class="text-label-lg font-label-lg border-b-2 border-primary text-primary dark:border-inverse-primary dark:text-inverse-primary font-bold pb-1 transition-colors duration-200" href="#">Khám phá địa điểm</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#">Lịch trình nhóm</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#">Chi tiêu &amp; Chia tiền</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#">Nhật ký hành trình</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#">Kho kỷ niệm</a>
+</nav>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-3">
+<span class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-label-md font-label-md font-semibold">
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M12 21c-4.97 0-9-4.03-9-9s4.03-9 9-9 9 4.03 9 9-4.03 9-9 9z" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M12 7v5l3 3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+          Đà Lạt 3N2Đ • Nhóm 5 người
+        </span>
+<button class="p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-primary-fixed/40 transition-colors duration-200" title="Mời bạn bè" type="button">
+<span class="material-symbols-outlined text-[20px]">group_add</span>
+</button>
+<button class="relative p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-primary-fixed/40 transition-colors duration-200" title="Thông báo" type="button">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary"></span>
+</button>
+<img alt="Ảnh đại diện thành viên nhóm" class="w-9 h-9 rounded-full object-cover border border-outline-variant" data-alt="A warm, sunlit portrait of a young Vietnamese traveler smiling softly outdoors in Da Lat, wearing a light cream knit sweater with blurred pine trees and golden morning light in the background, editorial photography style matching a warm light-mode UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbLa2MkxgGJYQVCTUm7rSmpivkepQbPm9OepBppUTMOBVhUrlOJt8N6nHisyIveg6YgrRPm1uhBQjttwv7JkZRzkTAlb62bodU3FHNTGDc67OTK3VVQf0T__bezs2ZdqmhqeAUiHZDAtXVlMBlVufX4mdpfDcvoX38KHj_7-LDc86ZHJkbizj08a9yXAAbBneHz43R842Tttfita8iIifxIuQopD7S2Gyj-UuG2DqyvWfIyfWW8QE4Ym9rXSIKW9o"/>
+</div>
+</div>
+</header>
+<!-- Main Content Container -->
+<main class="max-w-7xl mx-auto px-6 py-8 space-y-6">
+<!-- Editorial Header & Filter Bar -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-6 shadow-sm space-y-5">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+<div class="space-y-1.5 max-w-2xl">
+<div class="inline-flex items-center gap-2 text-label-sm font-label-sm text-secondary uppercase tracking-wider">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+            Bản đồ &amp; Cẩm nang Đà Lạt
+          </div>
+<h1 class="text-headline-lg font-headline-lg text-on-surface">Khám phá địa điểm Đà Lạt</h1>
+<p class="text-body-md font-body-md text-on-surface-variant">
+            Tổng hợp quán cà phê săn mây, ẩm thực địa phương và tọa độ check-in được nhóm bạn trẻ yêu thích nhất theo từng cung đường.
+          </p>
+</div>
+<div class="flex flex-wrap items-center gap-3">
+<button class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary text-label-lg font-label-lg font-semibold shadow-sm transition-all duration-200 active:scale-[0.98]" id="open-suggest-modal" type="button">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M12 4v16m8-8H4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+            + Đề xuất địa điểm mới
+          </button>
+</div>
+</div>
+<!-- Search & Category Row -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-4 pt-2 border-t border-outline-variant/40">
+<!-- Search Input -->
+<div class="lg:col-span-5 relative">
+<svg class="w-4 h-4 text-on-surface-variant absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-lg bg-surface-container-lowest border border-outline-variant text-body-md font-body-md text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-all" id="search-input" placeholder="Tìm theo tên quán, món ăn, địa điểm..." type="text"/>
+</div>
+<!-- Category Filter Pills -->
+<div class="lg:col-span-7 flex flex-wrap items-center gap-2" id="category-filters">
+<span class="text-label-md font-label-md text-on-surface-variant mr-1">Danh mục:</span>
+<button class="cat-pill px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-primary text-on-primary border border-primary transition-all" data-category="Tất cả" type="button">Tất cả</button>
+<button class="cat-pill px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all" data-category="Cà phê" type="button">Cà phê</button>
+<button class="cat-pill px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all" data-category="Ẩm thực" type="button">Ẩm thực</button>
+<button class="cat-pill px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all" data-category="Săn mây" type="button">Săn mây</button>
+<button class="cat-pill px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all" data-category="Tham quan" type="button">Tham quan</button>
+<button class="cat-pill px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all" data-category="Chợ đêm" type="button">Chợ đêm</button>
+</div>
+</div>
+<!-- Route Filter Pills -->
+<div class="flex flex-wrap items-center gap-2 pt-1" id="route-filters">
+<span class="text-label-md font-label-md text-on-surface-variant mr-1">Cung đường:</span>
+<button class="route-pill px-3 py-1.5 rounded-lg text-label-md font-label-md bg-primary-fixed text-on-primary-fixed-variant border border-primary/30 font-semibold transition-all" data-route="Tất cả" type="button">Tất cả</button>
+<button class="route-pill px-3 py-1.5 rounded-lg text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all" data-route="Trung tâm – Hồ Xuân Hương" type="button">Trung tâm – Hồ Xuân Hương</button>
+<button class="route-pill px-3 py-1.5 rounded-lg text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all" data-route="Đồi Chè Cầu Đất – Trại Mát" type="button">Đồi Chè Cầu Đất – Trại Mát</button>
+<button class="route-pill px-3 py-1.5 rounded-lg text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all" data-route="Hồ Tuyền Lâm – Đèo Prenn" type="button">Hồ Tuyền Lâm – Đèo Prenn</button>
+<button class="route-pill px-3 py-1.5 rounded-lg text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all" data-route="Tà Nung – Thác Voi" type="button">Tà Nung – Thác Voi</button>
+<button class="route-pill px-3 py-1.5 rounded-lg text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all" data-route="Làng Cù Lần – Langbiang" type="button">Làng Cù Lần – Langbiang</button>
+</div>
+</section>
+<!-- Main Split Workspace -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- Left Column: Place Cards List (5 cols) -->
+<div class="lg:col-span-5 space-y-4">
+<div class="flex items-center justify-between px-1">
+<h2 class="text-title-md font-title-md text-on-surface">
+            Địa điểm gợi ý <span class="text-on-surface-variant font-normal" id="places-count">(6)</span>
+</h2>
+<span class="text-label-sm font-label-sm text-secondary">Nhấn vào thẻ để xem chi tiết</span>
+</div>
+<div class="space-y-4 max-h-[820px] overflow-y-auto pr-1 custom-scrollbar" id="places-list">
+<!-- Cards rendered by JS -->
+</div>
+</div>
+<!-- Right Column: Interactive Map + Place Detail & Reviews (7 cols) -->
+<div class="lg:col-span-7 space-y-6">
+<!-- Interactive Dalat Topographic Map -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-4 shadow-sm space-y-3">
+<div class="flex flex-wrap items-center justify-between gap-3">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<h3 class="text-title-md font-title-md text-on-surface">Bản đồ địa hình Đà Lạt</h3>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed/50 text-on-secondary-container text-label-sm font-label-sm">1.500m</span>
+</div>
+<button class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-surface-container-lowest border border-secondary text-secondary hover:bg-secondary hover:text-on-secondary text-label-md font-label-md font-semibold transition-all duration-200" id="radius-toggle-btn" type="button">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="9"></circle>
+<circle cx="12" cy="12" r="3"></circle>
+</svg>
+              Tìm gần Hồ Xuân Hương (2.5 km)
+            </button>
+</div>
+<!-- Stylized Topographic SVG Map -->
+<div class="relative w-full h-[320px] rounded-lg overflow-hidden border border-outline-variant/50 bg-surface-container-low">
+<svg class="w-full h-full select-none" id="dalat-map-svg" viewbox="0 0 800 400">
+<!-- Topographic Contour Lines -->
+<rect fill="#f2f3ff" height="400" width="800"></rect>
+<path d="M-40,90 C120,40 240,150 420,90 C600,30 710,120 840,70" fill="none" stroke="#dae2fd" stroke-width="1.5"></path>
+<path d="M-40,160 C150,110 280,210 460,150 C640,90 730,190 840,140" fill="none" stroke="#dae2fd" stroke-width="1.5"></path>
+<path d="M-40,250 C110,210 260,310 480,240 C660,180 740,280 840,230" fill="none" stroke="#dae2fd" stroke-width="1.5"></path>
+<path d="M-40,330 C160,290 310,370 520,310 C690,260 760,340 840,310" fill="none" stroke="#dae2fd" stroke-width="1.5"></path>
+<!-- Highland Roads / Routes -->
+<path d="M80,310 Q250,240 400,200 T710,120" fill="none" stroke="#e2bfb2" stroke-dasharray="6 4" stroke-width="3"></path>
+<path d="M400,200 Q370,290 330,350" fill="none" stroke="#e2bfb2" stroke-dasharray="5 4" stroke-width="2.5"></path>
+<path d="M400,200 Q240,140 130,90" fill="none" stroke="#e2bfb2" stroke-dasharray="5 4" stroke-width="2.5"></path>
+<!-- Xuan Huong Lake -->
+<path d="M355,190 C375,172 425,175 445,192 C460,205 435,222 400,218 C370,215 342,204 355,190 Z" fill="#b7eaff" stroke="#006780" stroke-width="1.5"></path>
+<text class="fill-secondary text-[11px] font-semibold" text-anchor="middle" x="400" y="234">Hồ Xuân Hương</text>
+<!-- Tuyen Lam Lake -->
+<path d="M295,315 C320,300 355,312 365,335 C372,350 340,362 315,352 C292,342 280,325 295,315 Z" fill="#b7eaff" opacity="0.85" stroke="#006780" stroke-width="1.2"></path>
+<text class="fill-secondary text-[10px] font-medium" text-anchor="middle" x="330" y="372">Hồ Tuyền Lâm</text>
+<!-- 2.5km Radius Overlay (Hidden by default) -->
+<g class="hidden" id="radius-circle-group">
+<circle cx="400" cy="200" fill="#006780" fill-opacity="0.08" r="115" stroke="#006780" stroke-dasharray="6 4" stroke-width="2"></circle>
+<text class="fill-secondary text-[11px] font-semibold" text-anchor="middle" x="400" y="78">Bán kính 2.5 km</text>
+</g>
+<!-- Map Pins Group (Populated by JS) -->
+<g id="map-pins-layer"></g>
+</svg>
+<!-- Map Legend -->
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/95 backdrop-blur-sm px-3 py-1.5 rounded-lg border border-outline-variant/60 flex items-center gap-4 text-label-sm font-label-sm text-on-surface-variant shadow-sm">
+<span class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span> Đang chọn
+              </span>
+<span class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span> Địa điểm khác
+              </span>
+</div>
+</div>
+</div>
+<!-- Place Detail & Community Reviews Panel -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-6 shadow-sm space-y-6" id="place-detail-panel">
+<!-- Populated by JS -->
+</div>
+</div>
+</section>
+</main>
+<!-- Suggest New Place Modal -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/40 backdrop-blur-xs p-4" id="suggest-modal">
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant w-full max-w-lg p-6 shadow-xl space-y-5">
+<div class="flex items-center justify-between border-b border-outline-variant/50 pb-3">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Đề xuất địa điểm mới</h3>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-primary hover:bg-primary-fixed/40 transition-colors" id="close-suggest-modal" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+<form class="space-y-4" id="suggest-form">
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1">Tên địa điểm *</label>
+<input class="w-full px-3.5 py-2 rounded-lg border border-outline-variant text-body-md focus:outline-none focus:ring-2 focus:ring-primary" name="name" placeholder="Ví dụ: Tiệm Cà Phê Bình Minh Ơi" required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1">Cung đường *</label>
+<select class="w-full px-3.5 py-2 rounded-lg border border-outline-variant text-body-md focus:outline-none focus:ring-2 focus:ring-primary bg-surface-container-lowest" name="route">
+<option>Trung tâm – Hồ Xuân Hương</option>
+<option>Đồi Chè Cầu Đất – Trại Mát</option>
+<option>Hồ Tuyền Lâm – Đèo Prenn</option>
+<option>Tà Nung – Thác Voi</option>
+<option>Làng Cù Lần – Langbiang</option>
+</select>
+</div>
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1">Danh mục *</label>
+<select class="w-full px-3.5 py-2 rounded-lg border border-outline-variant text-body-md focus:outline-none focus:ring-2 focus:ring-primary bg-surface-container-lowest" name="category">
+<option>Cà phê</option>
+<option>Ẩm thực</option>
+<option>Săn mây</option>
+<option>Tham quan</option>
+<option>Chợ đêm</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1">Địa chỉ *</label>
+<input class="w-full px-3.5 py-2 rounded-lg border border-outline-variant text-body-md focus:outline-none focus:ring-2 focus:ring-primary" name="address" placeholder="Số nhà, tên đường, phường..." required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1">Giờ mở cửa</label>
+<input class="w-full px-3.5 py-2 rounded-lg border border-outline-variant text-body-md focus:outline-none focus:ring-2 focus:ring-primary" name="hours" placeholder="07:00 – 21:30" type="text"/>
+</div>
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1">Khoảng giá</label>
+<input class="w-full px-3.5 py-2 rounded-lg border border-outline-variant text-body-md focus:outline-none focus:ring-2 focus:ring-primary" name="price" placeholder="45.000đ – 85.000đ" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1">Tọa độ Lat/Lng</label>
+<input class="w-full px-3.5 py-2 rounded-lg border border-outline-variant text-body-md focus:outline-none focus:ring-2 focus:ring-primary" name="coords" placeholder="11.9404° N, 108.4583° E" type="text"/>
+</div>
+<div class="flex justify-end gap-3 pt-2">
+<button class="px-4 py-2 rounded-lg border border-outline-variant text-on-surface-variant hover:text-on-surface text-label-lg font-label-lg" id="cancel-suggest-modal" type="button">Hủy</button>
+<button class="px-5 py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary text-label-lg font-label-lg font-semibold shadow-sm" type="submit">Gửi đề xuất</button>
+</div>
+</form>
+</div>
+</div>
+<script>
+    const placesData = [
+      {
+        id: 1,
+        name: "Tiệm Cà Phê Túi Mơ To",
+        category: "Cà phê",
+        route: "Đồi Chè Cầu Đất – Trại Mát",
+        rating: 4.8,
+        hours: "07:00 – 21:30",
+        price: "45.000đ – 85.000đ",
+        address: "Hẻm 31 Sào Nam, Phường 11, Đà Lạt",
+        coords: "11.9465° N, 108.4812° E",
+        nearCenter: false,
+        mapX: 565,
+        mapY: 145,
+        tags: ["View thung lũng", "Cúc họa mi", "Sống ảo"],
+        imageAlt: "A sunlit wooden garden cafe in Da Lat surrounded by blooming white daisies and lush green pine hills in the distance. Warm morning light filters through a glass greenhouse, creating an airy, editorial highland atmosphere with soft cream and terracotta tones.",
+        reviews: [
+          { author: "Minh Anh", rating: 5, month: "Đi tháng 11", comment: "Không gian cực kỳ thơ mộng, buổi sáng ngồi ngoài vườn ngắm thung lũng rất chill. Cà phê muối ngon." },
+          { author: "Hoàng Nam", rating: 4, month: "Đi tháng 10", comment: "Cuối tuần hơi đông nhưng góc chụp ảnh nào cũng đẹp, nên đi tầm 7h30 sáng." }
+        ]
+      },
+      {
+        id: 2,
+        name: "Lẩu Gà Lá É Tao Ngộ",
+        category: "Ẩm thực",
+        route: "Trung tâm – Hồ Xuân Hương",
+        rating: 4.7,
+        hours: "09:00 – 22:00",
+        price: "200.000đ – 350.000đ",
+        address: "Số 5 Đường 3/4, Phường 3, Đà Lạt",
+        coords: "11.9342° N, 108.4451° E",
+        nearCenter: true,
+        mapX: 430,
+        mapY: 225,
+        tags: ["Đặc sản", "Ấm bụng", "Nhóm bạn"],
+        imageAlt: "A steaming traditional Vietnamese chicken hotpot with fresh green basil leaves, bamboo shoots, and mushrooms served on a rustic wooden table in Da Lat. Warm ambient lighting highlights the rich golden broth, evoking a cozy highland dinner.",
+        reviews: [
+          { author: "Thảo Vy", rating: 5, month: "Đi tháng 12", comment: "Trời Đà Lạt se lạnh ăn nồi lẩu gà lá é nóng hổi là hết sẩy. Nhóm 5 người gọi 2 nồi vừa no." }
+        ]
+      },
+      {
+        id: 3,
+        name: "Đồi Đa Phú",
+        category: "Săn mây",
+        route: "Làng Cù Lần – Langbiang",
+        rating: 4.9,
+        hours: "04:30 – 18:00",
+        price: "Miễn phí",
+        address: "Phường 7, TP. Đà Lạt (hướng Thung Lũng Vàng)",
+        coords: "11.9854° N, 108.4120° E",
+        nearCenter: false,
+        mapX: 165,
+        mapY: 95,
+        tags: ["Săn mây", "Cắm trại", "Bình minh"],
+        imageAlt: "A breathtaking sunrise above a sea of white clouds at Da Phu hill in Da Lat, with silhouettes of pine trees emerging from the mist. Golden and soft orange morning rays illuminate the highland horizon in a serene editorial landscape.",
+        reviews: [
+          { author: "Quốc Bảo", rating: 5, month: "Đi tháng 11", comment: "5h sáng có mặt là thấy biển mây dày đặc. Đường lên hơi dốc nhưng cực kỳ xứng đáng." }
+        ]
+      },
+      {
+        id: 4,
+        name: "Hồ Tuyền Lâm",
+        category: "Tham quan",
+        route: "Hồ Tuyền Lâm – Đèo Prenn",
+        rating: 4.8,
+        hours: "06:00 – 18:30",
+        price: "Miễn phí (Chèo SUP ~250k)",
+        address: "Phường 4, TP. Đà Lạt",
+        coords: "11.8975° N, 108.4350° E",
+        nearCenter: false,
+        mapX: 330,
+        mapY: 335,
+        tags: ["Chèo SUP", "Rừng thông", "Bình yên"],
+        imageAlt: "Calm turquoise waters of Tuyen Lam Lake in Da Lat surrounded by dense green pine forests under soft morning mist. A small wooden pier extends into the tranquil lake, reflecting warm sunlight in a peaceful editorial travel photograph.",
+        reviews: [
+          { author: "Lan Phương", rating: 5, month: "Đi tháng 9", comment: "Thuê SUP chèo buổi sáng mặt hồ phẳng lặng như gương, không khí trong lành tuyệt đối." }
+        ]
+      },
+      {
+        id: 5,
+        name: "Chợ Đêm Đà Lạt",
+        category: "Chợ đêm",
+        route: "Trung tâm – Hồ Xuân Hương",
+        rating: 4.5,
+        hours: "17:00 – 23:30",
+        price: "20.000đ – 100.000đ",
+        address: "Đường Nguyễn Thị Minh Khai, Phường 1, Đà Lạt",
+        coords: "11.9426° N, 108.4375° E",
+        nearCenter: true,
+        mapX: 385,
+        mapY: 180,
+        tags: ["Ăn vặt", "Bánh tráng nướng", "Sữa đậu nành"],
+        imageAlt: "Vibrant evening atmosphere at Da Lat Night Market with warm glowing food stalls selling grilled rice paper and hot soy milk. Young travelers stroll along the highland street in cozy jackets under soft amber streetlamps.",
+        reviews: [
+          { author: "Tuấn Kiệt", rating: 4, month: "Đi tháng 11", comment: "Đông vui, nhiều đồ ăn vặt ngon như bánh tráng nướng, xiên que và sữa đậu nành nóng." }
+        ]
+      },
+      {
+        id: 6,
+        name: "Thác Voi – Tà Nung",
+        category: "Tham quan",
+        route: "Tà Nung – Thác Voi",
+        rating: 4.6,
+        hours: "07:30 – 17:00",
+        price: "30.000đ",
+        address: "Thị trấn Nam Ban, Huyện Lâm Hà, Lâm Đồng",
+        coords: "11.8231° N, 108.3340° E",
+        nearCenter: false,
+        mapX: 115,
+        mapY: 295,
+        tags: ["Thác hùng vĩ", "Cung đường đèo", "Khám phá"],
+        imageAlt: "Majestic Elephant Waterfall cascading down rugged moss-covered rocks in Ta Nung, Da Lat highlands. Lush tropical foliage frames the powerful white water spray, bathed in crisp natural daylight with a refreshing misty atmosphere.",
+        reviews: [
+          { author: "Đức Duy", rating: 5, month: "Đi tháng 10", comment: "Cung đường đèo Tà Nung chạy xe máy cực đẹp, thác nước chảy mạnh và rất hùng vĩ." }
+        ]
+      }
+    ];
+
+    let selectedPlaceId = 1;
+    let activeCategory = "Tất cả";
+    let activeRoute = "Tất cả";
+    let searchQuery = "";
+    let radiusActive = false;
+
+    const placesListEl = document.getElementById("places-list");
+    const placesCountEl = document.getElementById("places-count");
+    const mapPinsLayer = document.getElementById("map-pins-layer");
+    const detailPanelEl = document.getElementById("place-detail-panel");
+    const radiusToggleBtn = document.getElementById("radius-toggle-btn");
+    const radiusCircleGroup = document.getElementById("radius-circle-group");
+
+    function getFilteredPlaces() {
+      return placesData.filter(p => {
+        const matchCat = activeCategory === "Tất cả" || p.category === activeCategory;
+        const matchRoute = activeRoute === "Tất cả" || p.route === activeRoute;
+        const matchRadius = !radiusActive || p.nearCenter;
+        const q = searchQuery.trim().toLowerCase();
+        const matchSearch = !q ||
+          p.name.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.tags.some(t => t.toLowerCase().includes(q)) ||
+          p.address.toLowerCase().includes(q);
+        return matchCat && matchRoute && matchRadius && matchSearch;
+      });
+    }
+
+    function renderPlacesList() {
+      const filtered = getFilteredPlaces();
+      placesCountEl.textContent = `(${filtered.length})`;
+
+      if (filtered.length === 0) {
+        placesListEl.innerHTML = `
+          <div class="bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-8 text-center space-y-2">
+            <p class="text-title-md font-title-md text-on-surface">Không tìm thấy địa điểm phù hợp</p>
+            <p class="text-body-sm font-body-sm text-on-surface-variant">Thử thay đổi bộ lọc cung đường hoặc từ khóa tìm kiếm nhé.</p>
+          </div>
+        `;
+        return;
+      }
+
+      placesListEl.innerHTML = filtered.map((place, idx) => {
+        const isSelected = place.id === selectedPlaceId;
+        return `
+          <article data-id="${place.id}" class="place-card cursor-pointer rounded-xl border transition-all duration-200 p-4 flex gap-4 ${isSelected ? 'bg-surface-container-lowest border-primary ring-2 ring-primary/20 shadow-md' : 'bg-surface-container-lowest border-outline-variant/60 hover:border-primary/60 shadow-sm'}">
+            <div class="relative w-28 h-28 shrink-0 rounded-lg overflow-hidden bg-surface-container-low">
+              <img src="placeholder" data-alt="${place.imageAlt}" alt="${place.name}" class="w-full h-full object-cover">
+              <span class="absolute top-2 left-2 w-6 h-6 rounded-full ${isSelected ? 'bg-primary text-on-primary' : 'bg-surface-container-lowest/90 text-on-surface'} text-label-sm font-label-sm font-bold flex items-center justify-center shadow-xs">${place.id}</span>
+            </div>
+
+            <div class="flex-1 min-w-0 space-y-1.5">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="text-title-md font-title-md text-on-surface truncate">${place.name}</h3>
+                <span class="inline-flex items-center gap-1 text-label-md font-label-md font-semibold text-primary shrink-0">
+                  <svg class="w-3.5 h-3.5 fill-primary" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  ${place.rating}
+                </span>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2 text-label-sm font-label-sm">
+                <span class="px-2 py-0.5 rounded-full bg-secondary-fixed/60 text-on-secondary-container font-semibold">${place.category}</span>
+                <span class="text-on-surface-variant truncate">${place.route}</span>
+              </div>
+
+              <div class="flex items-center gap-3 text-body-sm font-body-sm text-on-surface-variant pt-0.5">
+                <span>${place.hours}</span>
+                <span>•</span>
+                <span class="font-medium text-on-surface">${place.price}</span>
+              </div>
+
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                ${place.tags.map(tag => `<span class="px-2 py-0.5 rounded-md bg-surface-container-low text-on-surface-variant text-label-sm font-label-sm">${tag}</span>`).join("")}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      document.querySelectorAll(".place-card").forEach(card => {
+        card.addEventListener("click", () => {
+          selectedPlaceId = Number(card.dataset.id);
+          renderAll();
+        });
+      });
+    }
+
+    function renderMapPins() {
+      const filtered = getFilteredPlaces();
+      mapPinsLayer.innerHTML = filtered.map(place => {
+        const isSelected = place.id === selectedPlaceId;
+        const fill = isSelected ? "#a33900" : "#006780";
+        const r = isSelected ? 15 : 12;
+        return `
+          <g class="cursor-pointer map-pin" data-id="${place.id}" transform="translate(${place.mapX}, ${place.mapY})">
+            ${isSelected ? `<circle r="22" fill="#a33900" fill-opacity="0.18" />` : ""}
+            <circle r="${r}" fill="${fill}" stroke="#ffffff" stroke-width="2.5" />
+            <text y="4" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">${place.id}</text>
+          </g>
+        `;
+      }).join("");
+
+      document.querySelectorAll(".map-pin").forEach(pin => {
+        pin.addEventListener("click", () => {
+          selectedPlaceId = Number(pin.dataset.id);
+          renderAll();
+        });
+      });
+    }
+
+    function renderDetailPanel() {
+      const place = placesData.find(p => p.id === selectedPlaceId) || placesData[0];
+      if (!place) return;
+
+      detailPanelEl.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 border-b border-outline-variant/50 pb-4">
+          <div class="space-y-1.5">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed/60 text-on-secondary-container text-label-sm font-label-sm font-semibold">${place.category}</span>
+              <span class="text-label-md font-label-md text-on-surface-variant">${place.route}</span>
+            </div>
+            <h2 class="text-headline-md font-headline-md text-on-surface">${place.name}</h2>
+            <p class="text-body-sm font-body-sm text-on-surface-variant flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-primary shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              ${place.address}
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:items-end gap-1.5 shrink-0">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-secondary-fixed/40 text-secondary text-label-sm font-label-sm font-semibold">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v2m0 16v2M2 12h2m16 0h2m-5.636-5.636l-1.414 1.414M7.05 16.95l-1.414 1.414M16.95 16.95l-1.414-1.414M7.05 7.05L5.636 5.636" />
+              </svg>
+              ${place.coords}
+            </span>
+            <span class="text-body-sm font-body-sm text-on-surface-variant">${place.hours} • <strong class="text-on-surface">${place.price}</strong></span>
+          </div>
+        </div>
+
+        <!-- Community Reviews -->
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-title-md font-title-md text-on-surface">Đánh giá từ cộng đồng (${place.reviews.length})</h3>
+            <span class="text-label-md font-label-md text-primary font-semibold">${place.rating} / 5.0</span>
+          </div>
+
+          <div class="space-y-3">
+            ${place.reviews.map(rev => `
+              <div class="p-3.5 rounded-lg bg-surface-container-low border border-outline-variant/40 space-y-1.5">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="text-label-lg font-label-lg font-semibold text-on-surface">${rev.author}</span>
+                    <span class="px-2 py-0.5 rounded-full bg-surface-container-lowest border border-outline-variant text-label-sm font-label-sm text-secondary">${rev.month}</span>
+                  </div>
+                  <span class="text-label-md font-label-md font-semibold text-primary">${rev.rating} ★</span>
+                </div>
+                <p class="text-body-sm font-body-sm text-on-surface-variant">${rev.comment}</p>
+              </div>
+            `).join("")}
+          </div>
+
+          <!-- Compact Write Review Form -->
+          <form id="review-form" class="pt-3 border-t border-outline-variant/50 space-y-3">
+            <h4 class="text-label-lg font-label-lg font-semibold text-on-surface">Viết đánh giá của bạn</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <input required name="author" type="text" placeholder="Tên người đánh giá" class="px-3 py-2 rounded-lg border border-outline-variant text-body-sm focus:outline-none focus:ring-2 focus:ring-primary">
+              <select name="rating" class="px-3 py-2 rounded-lg border border-outline-variant text-body-sm bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary">
+                <option value="5">5 sao — Tuyệt vời</option>
+                <option value="4">4 sao — Rất tốt</option>
+                <option value="3">3 sao — Khá ổn</option>
+                <option value="2">2 sao — Bình thường</option>
+                <option value="1">1 sao — Chưa ưng</option>
+              </select>
+              <input required name="month" type="text" placeholder="Tháng đi (VD: Đi tháng 12)" class="px-3 py-2 rounded-lg border border-outline-variant text-body-sm focus:outline-none focus:ring-2 focus:ring-primary">
+            </div>
+            <div class="flex gap-3">
+              <input required name="comment" type="text" placeholder="Chia sẻ cảm nhận thực tế của bạn..." class="flex-1 px-3 py-2 rounded-lg border border-outline-variant text-body-sm focus:outline-none focus:ring-2 focus:ring-primary">
+              <button type="submit" class="px-4 py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary text-label-md font-label-md font-semibold shrink-0 transition-colors">Gửi</button>
+            </div>
+          </form>
+        </div>
+      `;
+
+      document.getElementById("review-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const fd = new FormData(e.target);
+        place.reviews.unshift({
+          author: fd.get("author"),
+          rating: Number(fd.get("rating")),
+          month: fd.get("month"),
+          comment: fd.get("comment")
+        });
+        renderDetailPanel();
+      });
+    }
+
+    function renderAll() {
+      renderPlacesList();
+      renderMapPins();
+      renderDetailPanel();
+    }
+
+    // Search
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderAll();
+    });
+
+    // Category Pills
+    document.querySelectorAll(".cat-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeCategory = btn.dataset.category;
+        document.querySelectorAll(".cat-pill").forEach(b => {
+          b.className = "cat-pill px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all";
+        });
+        btn.className = "cat-pill px-3.5 py-1.5 rounded-full text-label-md font-label-md bg-primary text-on-primary border border-primary transition-all";
+        renderAll();
+      });
+    });
+
+    // Route Pills
+    document.querySelectorAll(".route-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeRoute = btn.dataset.route;
+        document.querySelectorAll(".route-pill").forEach(b => {
+          b.className = "route-pill px-3 py-1.5 rounded-lg text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all";
+        });
+        btn.className = "route-pill px-3 py-1.5 rounded-lg text-label-md font-label-md bg-primary-fixed text-on-primary-fixed-variant border border-primary/30 font-semibold transition-all";
+        renderAll();
+      });
+    });
+
+    // 2.5km Radius Toggle
+    radiusToggleBtn.addEventListener("click", () => {
+      radiusActive = !radiusActive;
+      if (radiusActive) {
+        radiusCircleGroup.classList.remove("hidden");
+        radiusToggleBtn.classList.add("bg-secondary", "text-on-secondary");
+        radiusToggleBtn.classList.remove("bg-surface-container-lowest", "text-secondary");
+      } else {
+        radiusCircleGroup.classList.add("hidden");
+        radiusToggleBtn.classList.remove("bg-secondary", "text-on-secondary");
+        radiusToggleBtn.classList.add("bg-surface-container-lowest", "text-secondary");
+      }
+      renderAll();
+    });
+
+    // Suggest Modal
+    const suggestModal = document.getElementById("suggest-modal");
+    const openModal = () => {
+      suggestModal.classList.remove("hidden");
+      suggestModal.classList.add("flex");
+    };
+    const closeModal = () => {
+      suggestModal.classList.add("hidden");
+      suggestModal.classList.remove("flex");
+    };
+
+    document.getElementById("open-suggest-modal").addEventListener("click", openModal);
+    document.getElementById("close-suggest-modal").addEventListener("click", closeModal);
+    document.getElementById("cancel-suggest-modal").addEventListener("click", closeModal);
+
+    document.getElementById("suggest-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const newId = placesData.length + 1;
+      placesData.unshift({
+        id: newId,
+        name: fd.get("name"),
+        category: fd.get("category"),
+        route: fd.get("route"),
+        rating: 5.0,
+        hours: fd.get("hours") || "07:00 – 21:00",
+        price: fd.get("price") || "40.000đ – 90.000đ",
+        address: fd.get("address"),
+        coords: fd.get("coords") || "11.9404° N, 108.4583° E",
+        nearCenter: true,
+        mapX: 415,
+        mapY: 195,
+        tags: ["Mới đề xuất", fd.get("category")],
+        imageAlt: "A cozy, sunlit highland cafe and travel spot in Da Lat with wooden architecture, blooming flowers, and misty pine hills in the background, captured in a warm light-mode editorial photography style.",
+        reviews: []
+      });
+      selectedPlaceId = newId;
+      e.target.reset();
+      closeModal();
+      renderAll();
+    });
+
+    // Initial render
+    renderAll();
+  </script>
+</body></html>

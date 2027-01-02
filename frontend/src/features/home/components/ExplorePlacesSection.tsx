@@ -2,7 +2,11 @@ import { useState } from 'react'
 import { ArrowRight, Check, Plus } from 'lucide-react'
 import { ROUTE_FILTERS, SAMPLE_PLACES } from '../data/dalatSample'
 
-export function ExplorePlacesSection() {
+interface ExplorePlacesSectionProps {
+  onExploreAll?: () => void
+}
+
+export function ExplorePlacesSection({ onExploreAll }: ExplorePlacesSectionProps) {
   const [activeRoute, setActiveRoute] = useState<string>('Tất cả')
   const [addedPlaceIds, setAddedPlaceIds] = useState<string[]>([])
 
@@ -29,10 +33,16 @@ export function ExplorePlacesSection() {
           </h2>
         </div>
         <a
-          href="#kham-pha"
+          href="/places"
+          onClick={(e) => {
+            if (onExploreAll) {
+              e.preventDefault()
+              onExploreAll()
+            }
+          }}
           className="inline-flex items-center gap-1 font-label text-sm font-medium text-primary-strong hover:underline"
         >
-          Xem tất cả 48 địa điểm
+          Xem bản đồ &amp; tất cả địa điểm
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </a>
       </div>

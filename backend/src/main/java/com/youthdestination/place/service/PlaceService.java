@@ -2,6 +2,9 @@ package com.youthdestination.place.service;
 
 import java.util.List;
 
+import com.youthdestination.place.dto.CreatePlaceRequest;
+import com.youthdestination.place.dto.CreatePlaceReviewRequest;
+import com.youthdestination.place.dto.PlaceReviewResponse;
 import com.youthdestination.place.dto.PlaceSummaryResponse;
 import com.youthdestination.place.dto.RouteAreaResponse;
 import com.youthdestination.place.model.DalatRouteArea;
@@ -28,6 +31,12 @@ public interface PlaceService {
     );
 
     PlaceSummaryResponse getBySlug(String slug);
+
+    PlaceSummaryResponse createPlace(CreatePlaceRequest request);
+
+    List<PlaceReviewResponse> listReviews(String slug);
+
+    PlaceReviewResponse addReview(String slug, CreatePlaceReviewRequest request);
 
     List<RouteAreaResponse> listRoutes();
 }
